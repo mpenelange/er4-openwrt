@@ -1,5 +1,7 @@
 # OpenWrt for the Ubiquiti EdgeRouter 4, with hardware flow offload
 
+This repo has been superseded by https://github.com/mpenelange/er4-openwrt-offload - cleaner stock OpenWRT build. UI is now an apk that is in https://github.com/mpenelange/er4-ui
+
 This is a port of OpenWrt 25.12 to the Ubiquiti EdgeRouter 4 (ER-4: Cavium Octeon III
 CN7130, four cores, 1 GiB RAM, three RJ45 ports and an SFP cage). Upstream OpenWrt already runs
 on the ER-4, but without the flow offload engine that lets the stock firmware route at gigabit
